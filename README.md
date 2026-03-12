@@ -24,10 +24,10 @@ Understanding-the-Congestion-Impact-of-Unforeseen-Events-An-Integrated-Data-Driv
 │   ├── Chapter1_2_Analysis.ipynb
 │   ├── Chapter3_Analysis.ipynb
 │   ├── Chapter5.ipynb
-│   ├── RQ1_Accident Severity Impact Analysis.ipynb
-│   ├── RQ2_Exploring Congestion-Related Accident Patterns.ipynb
-│   ├── RQ3_Exploring Construction-Related Accident Patterns.ipynb
-│   ├── RQ4_Exploring Environmental-Related Accident Patterns.ipynb
+│   ├── Accident Severity Impact Analysis.ipynb
+│   ├── Congestion-Related Accident Patterns.ipynb
+│   ├── Construction-Related Accident Patterns.ipynb
+│   ├── Environmental-Related Accident Patterns.ipynb
 │   └── statistical_tests.py
 ├── requirements.txt							
 ```
